@@ -107,7 +107,8 @@ const pages = document.querySelectorAll('[data-page]');
       }
     });
 
-    if (pages.length) {
+    const isSpa = pages.length > 1;
+    if (isSpa) {
       window.addEventListener('hashchange', () => {
         const target = location.hash.replace('#', '') || 'home';
         if (target !== activePage) showPage(target, false);
@@ -116,7 +117,7 @@ const pages = document.querySelectorAll('[data-page]');
 
     mainMenu?.setAttribute('aria-hidden', window.innerWidth <= 620 ? 'true' : 'false');
     setLanguage(localStorage.getItem('riacaya-lang') || 'en');
-    if (pages.length) {
+    if (isSpa) {
       showPage(location.hash.replace('#', '') || 'home', false);
       setTimeout(() => window.scrollTo({ top: 0, behavior: 'auto' }), 80);
     }

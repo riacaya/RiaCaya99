@@ -6,26 +6,35 @@ Static website for RiaCaya, built for GitHub Pages.
 
 ```text
 .
-├── index.html              # Main landing page (refactored baseline)
+├── index.html              # Home page
+├── pages/
+│   ├── services.html
+│   ├── process.html
+│   ├── about.html
+│   └── contact.html
+├── sell/
+│   ├── index.html          # Property catalog
+│   ├── property.html       # Property detail (?id=rc-001)
+│   ├── properties.json     # Property data source
+│   ├── properties.js       # File:// fallback
+│   └── media/              # Property images by ID
 ├── css/
 │   ├── main.css            # Shared styles
 │   └── pages/
+│       ├── home.css
+│       ├── services.css
+│       ├── process.css
+│       ├── about.css
+│       ├── contact.css
 │       └── sell.css
 ├── js/
 │   ├── i18n.js             # EN/ID translations
 │   ├── main.js             # Shared UI behavior
 │   └── sell.js             # Sell catalog/detail rendering
-├── sell/
-│   ├── index.html          # Property catalog
-│   ├── property.html       # Property detail (?id=rc-001)
-│   ├── properties.json     # Property data source
-│   └── media/              # Property images by ID
-├── chat/
-│   └── index.html          # Chat page
 ├── assets/
 │   ├── images/
 │   └── icons/
-└── RiaCaya99.html          # Original baseline (reference)
+└── RiaCaya99.html          # Original baseline (reference, ignored by git)
 ```
 
 ## Add a property
@@ -37,7 +46,7 @@ Static website for RiaCaya, built for GitHub Pages.
 
 ## Contact
 
-Use the Contact section on the home page for WhatsApp/email inquiries. WhatsApp is the fastest channel.
+Use the Contact page for WhatsApp/email inquiries. WhatsApp is the fastest channel.
 
 ## Local preview
 
