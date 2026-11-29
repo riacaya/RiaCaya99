@@ -983,10 +983,55 @@ a.tab-btn { text-decoration: none; }
   line-height: 1.55;
 }
 
+.page-compact .split {
+  gap: 20px;
+  align-items: stretch;
+}
+
+.page-compact .portrait {
+  min-height: 0;
+  height: 100%;
+}
+
+.page-compact .about {
+  padding: 20px;
+}
+
+.page-compact .about h2 {
+  font-size: clamp(20px, 2vw, 28px);
+  margin-bottom: 10px;
+}
+
+.page-compact .about p {
+  font-size: 13px;
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+
+.page-compact .checklist {
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.page-compact .checklist li::before {
+  margin-top: 8px;
+}
+
+.page-compact .quote-box {
+  margin-top: 14px;
+  padding: 14px 18px;
+  font-size: clamp(16px, 1.7vw, 22px);
+  line-height: 1.3;
+}
+
 @media (max-width: 960px) {
   .page-compact .page { align-items: flex-start; }
   .page-compact .panel { padding: 18px 0 40px; }
   .page-compact .card { padding: 22px; }
+  .page-compact .split { grid-template-columns: 1fr; gap: 14px; }
+  .page-compact .portrait { min-height: 220px; height: auto; }
+  .page-compact .quote-box { font-size: 18px; }
 }
 
 @media (max-width: 620px) {
