@@ -502,13 +502,13 @@
 
 
     .contact-wrap {
-      display: grid;
-      grid-template-columns: 1fr;
+      display: flex;
+      justify-content: center;
     }
 
     .contact-card {
+      width: 100%;
       max-width: 720px;
-      margin: 0 auto;
       padding: 30px;
       border: 1px solid rgba(255,255,255,.11);
       border-radius: 10px;
@@ -589,7 +589,7 @@
       body { font-size: 15.5px; }
       h2 { font-size: clamp(29px, 5.8vw, 42px); }
       h3 { font-size: 23px; }
-      .cards, .property-grid, .split, .contact-wrap { grid-template-columns: 1fr; }
+      .cards, .property-grid, .split { grid-template-columns: 1fr; }
       .portrait { min-height: 360px; height: auto; }
     }
 
