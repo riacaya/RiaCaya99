@@ -35,8 +35,6 @@ const translations = {
     'about.point1': 'Main focus: investors, industry, developers, and large-scale projects',
     'about.point2': 'Still serving local buyers and private investment needs',
     'about.point3': 'Direct communication through WhatsApp and email',
-    'about.quoteLead': 'The right land is the first page of a future yet to be written:',
-    'about.quote': ' factories, hospitals, plantations, homes, and growth beginning to breathe.',
 
     'process.eyebrow': 'Process',
     'process.title': 'A clearer path from requirement to opportunity.',
@@ -128,8 +126,6 @@ const translations = {
     'about.point1': 'Fokus utama: investor, industri, pengembang, dan proyek berskala besar',
     'about.point2': 'Tetap melayani buyer lokal serta investasi pribadi',
     'about.point3': 'Komunikasi langsung melalui WhatsApp dan email',
-    'about.quoteLead': 'Lahan yang tepat adalah halaman pertama dari masa depan yang belum tertulis:',
-    'about.quote': ' pabrik, rumah sakit, kebun, rumah, dan pertumbuhan yang mulai bernapas.',
 
     'process.eyebrow': 'Proses',
     'process.title': 'Alur lebih jelas dari kebutuhan menuju peluang.',
