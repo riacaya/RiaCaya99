@@ -75,13 +75,4 @@
   if (mainMenu) mainMenu.setAttribute('aria-hidden', window.innerWidth <= 620 ? 'true' : 'false');
   setLanguage(localStorage.getItem('riacaya-lang') || 'en');
 
-  // Quick WhatsApp chat (Contact)
-  const quickChatBtn = document.getElementById('quickChatBtn');
-  const quickChatMsg = document.getElementById('quickChatMsg');
-  if (quickChatBtn && quickChatMsg) {
-    quickChatBtn.addEventListener('click', () => {
-      const text = quickChatMsg.value.trim() || 'Hello RiaCaya, I would like to discuss a land/property opportunity.';
-      window.open(`https://wa.me/6282338013610?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-    });
-  }
 })();
