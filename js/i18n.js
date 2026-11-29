@@ -20,7 +20,6 @@ const translations = {
 
     'services.eyebrow': 'Services',
     'services.title': 'Land is where investor vision begins to stand.',
-    'services.copy': 'RiaCaya connects landowners, investors, developers, industrial operators, and private buyers seeking meaningful property assets.',
     'services.card1.title': 'Industrial Land',
     'services.card1.copy': 'Land opportunities for factories, warehouses, industrial estates, logistics facilities, and large-scale business expansion.',
     'services.card2.title': 'Hospitals & Public Facilities',
@@ -73,7 +72,6 @@ const translations = {
 
     'sell.eyebrow': 'Sell',
     'sell.title': 'Property listings',
-    'sell.copy': 'Curated properties and land opportunities currently offered. Contact us for details, documents, and site visits.',
     'sell.filter.all': 'All',
     'sell.filter.industrial': 'Industrial',
     'sell.filter.agriculture': 'Agriculture',
@@ -116,7 +114,6 @@ const translations = {
 
     'services.eyebrow': 'Layanan',
     'services.title': 'Lahan adalah tempat visi investor mulai berpijak.',
-    'services.copy': 'RiaCaya menghubungkan pemilik peluang lahan, investor, pengembang, pelaku industri, dan buyer pribadi yang mencari aset properti bernilai.',
     'services.card1.title': 'Lahan Industri',
     'services.card1.copy': 'Peluang lahan untuk pabrik, gudang, kawasan industri, fasilitas logistik, dan ekspansi usaha berskala besar.',
     'services.card2.title': 'Rumah Sakit & Fasilitas Publik',
@@ -169,7 +166,6 @@ const translations = {
 
     'sell.eyebrow': 'Jual',
     'sell.title': 'Listing properti',
-    'sell.copy': 'Properti dan peluang lahan terkurasi yang sedang ditawarkan. Hubungi kami untuk detail, dokumen, dan kunjungan lokasi.',
     'sell.filter.all': 'Semua',
     'sell.filter.industrial': 'Industri',
     'sell.filter.agriculture': 'Pertanian',
