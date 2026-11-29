@@ -112,3 +112,15 @@ const pages = document.querySelectorAll('[data-page]');
       showPage(location.hash.replace('#', '') || 'home', false);
       setTimeout(() => window.scrollTo({ top: 0, behavior: 'auto' }), 80);
     }
+
+
+// Quick WhatsApp chat (Contact)
+(() => {
+  const btn = document.getElementById('quickChatBtn');
+  const msg = document.getElementById('quickChatMsg');
+  if (!btn || !msg) return;
+  btn.addEventListener('click', () => {
+    const text = msg.value.trim() || 'Hello RiaCaya, I would like to discuss a land/property opportunity.';
+    window.open(`https://wa.me/6282338013610?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  });
+})();

@@ -156,13 +156,6 @@
           </span>
           <span class="menu-item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 17v-6m0-4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </button>
-        <a class="tab-btn" href="chat/index.html">
-          <span class="menu-copy">
-            <span class="menu-title" data-i18n="nav.chat">Chat</span>
-            <span class="menu-sub" data-i18n="menu.chat.sub">Live chat with RiaCaya</span>
-          </span>
-          <span class="menu-item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
         <button class="tab-btn" type="button" data-tab-link="contact">
           <span class="menu-copy">
             <span class="menu-title" data-i18n="nav.contact">Contact</span>
@@ -375,6 +368,11 @@
             <p class="contact-line">Email:<br><a href="mailto:riacaya99@gmail.com">riacaya99@gmail.com</a></p>
             <p class="contact-line" data-i18n="contact.note">For faster response, share the target location, estimated land size, project type, and investment timeline.</p>
             <p class="contact-line" data-i18n="contact.trust">Initial discussion is non-binding and focused on understanding your requirement clearly.</p>
+            <div class="quick-chat">
+              <label for="quickChatMsg" class="quick-chat-label" data-i18n="contact.quick.label">Quick WhatsApp message</label>
+              <textarea id="quickChatMsg" rows="3" data-i18n-placeholder="contact.quick.placeholder" placeholder="Type a quick message..."></textarea>
+              <button type="button" class="btn btn-primary" id="quickChatBtn" data-i18n="contact.quick.send">Chat on WhatsApp</button>
+            </div>
           </div>
 
           <form action="mailto:riacaya99@gmail.com" method="post" enctype="text/plain">
