@@ -1,0 +1,8 @@
+# Exclude original baseline single HTML
+RiaCaya99.html
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

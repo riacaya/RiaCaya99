@@ -1,0 +1,39 @@
+/* Sell page */
+.subpage .page { display: block; min-height: calc(100vh - var(--header-h) - var(--footer-h)); }
+.subpage-hero .panel { padding-top: 34px; }
+.sell-filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 24px; }
+.filter-btn {
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.04);
+  color: var(--paper);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.filter-btn.active, .filter-btn:hover { background: var(--gold-soft); color: #141414; border-color: var(--gold-soft); }
+.sell-empty { color: var(--muted); padding: 20px 0; }
+.property-card-link { display: block; color: inherit; }
+.property .property-body .meta { color: var(--muted-dark); font-size: 13px; margin: 8px 0; }
+.property .property-body .status { display: inline-block; margin-top: 10px; padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .05em; background: rgba(201,164,95,.14); color: #866735; }
+.property .property-body .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.property .property-body .actions .btn { min-height: 40px; padding: 0 14px; font-size: 13px; }
+.property-detail { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
+.detail-gallery { display: grid; gap: 12px; }
+.detail-gallery img { width: 100%; border-radius: 10px; border: 1px solid rgba(255,255,255,.08); background: #111; }
+.detail-info { padding: 28px; border: 1px solid rgba(255,255,255,.11); border-radius: 10px; background: rgba(255,255,255,.055); }
+.detail-info h3 { margin-bottom: 14px; }
+.spec-list { list-style: none; display: grid; gap: 10px; margin: 18px 0; }
+.spec-list li { display: flex; justify-content: space-between; gap: 16px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.08); color: var(--muted); }
+.spec-list li strong { color: var(--paper); text-align: right; }
+.detail-desc { color: var(--muted); margin: 16px 0 22px; line-height: 1.7; }
+.detail-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.map-embed { margin-top: 20px; border: 0; width: 100%; height: 260px; border-radius: 10px; filter: grayscale(.2) contrast(1.02); }
+@media (max-width: 960px) { .property-detail { grid-template-columns: 1fr; } }
+@media (max-width: 620px) {
+  .subpage .site-header { position: relative; display: block; }
+  .subpage .panel-header { grid-template-columns: 44px 1fr 20px; }
+  .subpage .icon-btn.mobile-back { display: inline-grid; }
+  .detail-info { padding: 22px; }
+}

@@ -1,0 +1,114 @@
+const pages = document.querySelectorAll('[data-page]');
+    const tabLinks = document.querySelectorAll('[data-tab-link]');
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const langButtons = document.querySelectorAll('.lang-btn');
+    const siteHeader = document.querySelector('.site-header');
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainMenu = document.querySelector('#mainMenu');
+    let currentLang = 'en';
+    history.scrollRestoration = 'manual';
+    if (location.hash === '#home') {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+
+    function showPage(pageName, pushHash = true) {
+      if (!pages.length) return;
+      const selected = document.querySelector(`[data-page="${pageName}"]`) ? pageName : 'home';
+
+      closeMenu();
+      document.body.classList.toggle('is-home', selected === 'home');
+      pages.forEach(page => page.classList.toggle('active', page.dataset.page === selected));
+      tabButtons.forEach(button => button.classList.toggle('active', button.dataset.tabLink === selected));
+
+      if (pushHash) {
+        history.replaceState(null, '', `#${selected}`);
+      }
+
+      window.scrollTo({ top: 0, behavior: pushHash ? 'smooth' : 'auto' });
+    }
+
+    function closeMenu() {
+      siteHeader?.classList.remove('menu-open');
+      document.body.classList.remove('menu-active');
+      menuToggle?.setAttribute('aria-expanded', 'false');
+      menuToggle?.setAttribute('aria-label', 'Open menu');
+      mainMenu?.setAttribute('aria-hidden', window.innerWidth <= 620 ? 'true' : 'false');
+    }
+
+    function toggleMenu() {
+      const isOpen = siteHeader?.classList.toggle('menu-open');
+      document.body.classList.toggle('menu-active', Boolean(isOpen));
+      menuToggle?.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      menuToggle?.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+      mainMenu?.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+    }
+
+    function setLanguage(lang) {
+      currentLang = translations[lang] ? lang : 'en';
+      localStorage.setItem('riacaya-lang', currentLang);
+      document.documentElement.lang = currentLang;
+      langButtons.forEach(button => button.classList.toggle('active', button.dataset.lang === currentLang));
+
+      document.querySelectorAll('[data-i18n]').forEach(element => {
+        const key = element.dataset.i18n;
+        if (translations[currentLang][key]) {
+          element.textContent = translations[currentLang][key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+        const key = element.dataset.i18nPlaceholder;
+        if (translations[currentLang][key]) {
+          element.placeholder = translations[currentLang][key];
+        }
+      });
+    }
+
+    tabLinks.forEach(link => {
+      link.addEventListener('click', event => {
+        const target = link.dataset.tabLink;
+        if (target && document.querySelector(`[data-page="${target}"]`)) {
+          event.preventDefault();
+          showPage(target);
+        }
+      });
+    });
+
+    langButtons.forEach(button => {
+      button.addEventListener('click', () => setLanguage(button.dataset.lang));
+    });
+
+    menuToggle?.addEventListener('click', event => {
+      event.stopPropagation();
+      toggleMenu();
+    });
+
+    document.addEventListener('click', event => {
+      if (!siteHeader?.contains(event.target)) {
+        closeMenu();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 620) {
+        closeMenu();
+        mainMenu?.removeAttribute('aria-hidden');
+      }
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        closeMenu();
+      }
+    });
+
+    if (pages.length) {
+      window.addEventListener('hashchange', () => showPage(location.hash.replace('#', '') || 'home', false));
+    }
+
+    mainMenu?.setAttribute('aria-hidden', window.innerWidth <= 620 ? 'true' : 'false');
+    setLanguage(localStorage.getItem('riacaya-lang') || 'en');
+    if (pages.length) {
+      showPage(location.hash.replace('#', '') || 'home', false);
+      setTimeout(() => window.scrollTo({ top: 0, behavior: 'auto' }), 80);
+    }
