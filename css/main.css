@@ -247,12 +247,12 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      min-height: 42px;
-      padding: 0 18px;
+      min-height: 40px;
+      padding: 0 16px;
       border-radius: 999px;
       border: 1px solid transparent;
       font-weight: 800;
-      font-size: 14px;
+      font-size: 13.5px;
       cursor: pointer;
       transition: .22s ease;
       white-space: nowrap;
@@ -293,10 +293,11 @@
     .mobile-back { display: none; }
 
     .hero {
+      min-height: calc(100vh - var(--header-h) - var(--footer-h));
       min-height: calc(100svh - var(--header-h) - var(--footer-h));
       display: grid;
       align-items: center;
-      padding: 28px 0;
+      padding: 16px 0;
       background:
         linear-gradient(90deg, rgba(14,16,20,.94) 0%, rgba(14,16,20,.72) 48%, rgba(14,16,20,.2) 100%),
         url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat;
@@ -309,18 +310,18 @@
       letter-spacing: .18em;
       font-weight: 800;
       font-size: 10px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     h1, h2, h3 { font-family: var(--font-display); line-height: 1.08; letter-spacing: 0; }
-    h1 { font-size: clamp(44px, 5.6vw, 72px); margin-bottom: 6px; }
+    h1 { font-size: clamp(42px, 5.2vw, 68px); margin-bottom: 4px; }
     h2 { font-size: clamp(32px, 4vw, 50px); margin-bottom: 14px; }
     h3 { font-size: 25px; }
     .subtitle {
       font-family: var(--font-display);
       color: var(--gold-soft);
-      font-size: clamp(22px, 2.5vw, 32px);
-      margin-bottom: 16px;
+      font-size: clamp(20px, 2.3vw, 30px);
+      margin-bottom: 12px;
     }
 
     .hero p, .section-title p, .about p, .card p, .contact-line {
@@ -328,13 +329,13 @@
     }
 
     .hero p {
-      max-width: 600px;
-      font-size: 15px;
-      line-height: 1.55;
-      margin-bottom: 20px;
+      max-width: 580px;
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 16px;
     }
 
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
     .panel {
       padding: 34px 0 76px;
